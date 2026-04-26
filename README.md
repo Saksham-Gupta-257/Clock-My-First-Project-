@@ -2,10 +2,6 @@
 
 A simple, interactive web-based clock. This repository marks my very first web development project! It was built from scratch to practice and understand the core fundamentals of frontend web development: structuring content, styling interfaces, and adding dynamic behavior.
 
-## 🖼️ Project Preview
-
-![Project Screenshot](preview.png)
-
 ## ✨ Features
 
 * Displays the current local time.
